@@ -1,0 +1,6 @@
+{
+  "name": "Realtime Task Manager",
+  "description": "An elegant, offline-first real-time task manager with cloud sync rooms, categorized list cards, and interactive statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

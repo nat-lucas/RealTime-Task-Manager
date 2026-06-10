@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter --version)",
+      "Bash(flutter devices *)",
+      "Bash(flutter config *)",
+      "mcp__dart__add_roots",
+      "mcp__dart__pub",
+      "Bash(dart run *)",
+      "mcp__dart__analyze_files",
+      "mcp__dart__dart_format",
+      "Bash(perl -0pi -e 's/domain\\\\.Task/Task/g; s/domain\\\\.SyncConfig/SyncConfig/g' lib/features/tasks/data/local/app_database.dart)",
+      "mcp__dart__run_tests",
+      "Bash(flutter build *)",
+      "mcp__dart__launch_app",
+      "mcp__dart__get_runtime_errors",
+      "mcp__dart__hot_restart",
+      "Bash(flutter analyze *)",
+      "Bash(flutter test *)"
+    ]
+  }
+}
