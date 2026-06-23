@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Solid Deep Cosmic Background -->
+    <path
+        android:fillColor="#0F121F"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Ambient Teal Glow Rings (Safe nested dimensions inside the 108dp base canvas) -->
+    <path
+        android:fillColor="#220B666A"
+        android:pathData="M54,54m-46,0a46,46 0,1 1,92 0a46,46 0,1 1,-92 0" />
+    <path
+        android:fillColor="#3300FFCC"
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+</vector>

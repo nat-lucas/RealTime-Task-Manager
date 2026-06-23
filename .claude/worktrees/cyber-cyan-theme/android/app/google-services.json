@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "961648922320",
+    "project_id": "orbit-plan-b8004",
+    "storage_bucket": "orbit-plan-b8004.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:961648922320:android:ed903fda541d4fd59898d5",
+        "android_client_info": {
+          "package_name": "com.example.realtime_task_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqGqZO-E4RUIkGyOca4pQvdWUTp04WPhU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

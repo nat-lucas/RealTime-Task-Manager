@@ -1,0 +1,79 @@
+rules_version = '2';
+
+// Orbit Plan — Firestore security rules.
+//
+// Model:
+//   /users/{uid}/**            → private to that user.
+//   /rooms/{roomId}            → metadata readable by any signed-in user (so a
+//                                user can verify a room exists before joining);
+//                                writes restricted as below.
+//   /rooms/{roomId}/members/** → a user may add/remove ONLY their own membership.
+//   /rooms/{roomId}/tasks/**   → readable/writable only by current room members.
+//   /rooms/{roomId}/activity/* → readable + append-only by room members.
+//
+// Join flow assumed by the client (matters for the rules below):
+//   1. read /rooms/{roomId}                    (allowed to any signed-in user)
+//   2. create /rooms/{roomId}/members/{uid}    (self only)
+//   3. update /rooms/{roomId}.memberCount      (now a member, so allowed)
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isRoomMember(roomId) {
+      return isSignedIn()
+        && exists(/databases/$(database)/documents/rooms/$(roomId)/members/$(request.auth.uid));
+    }
+
+    // ---- Users: fully private subtree ----
+    match /users/{uid} {
+      allow read, write: if isSignedIn() && request.auth.uid == uid;
+
+      match /{document=**} {
+        allow read, write: if isSignedIn() && request.auth.uid == uid;
+      }
+    }
+
+    // ---- Rooms ----
+    match /rooms/{roomId} {
+      // Any signed-in user may read room metadata in order to join by code.
+      allow get: if isSignedIn();
+      // Listing/enumerating all rooms is not permitted.
+      allow list: if false;
+
+      // Creator must stamp themselves as createdBy.
+      allow create: if isSignedIn()
+        && request.resource.data.createdBy == request.auth.uid;
+
+      // Only members may mutate room metadata (e.g. name, memberCount).
+      allow update: if isRoomMember(roomId);
+
+      // Rooms are never hard-deleted from the client.
+      allow delete: if false;
+
+      match /members/{memberUid} {
+        allow read: if isRoomMember(roomId);
+        // A user may only create/modify/remove their OWN membership.
+        allow create: if isSignedIn()
+          && request.auth.uid == memberUid
+          && request.resource.data.role in ['owner', 'member'];
+        allow update: if isSignedIn() && request.auth.uid == memberUid;
+        allow delete: if isSignedIn() && request.auth.uid == memberUid;
+      }
+
+      match /tasks/{taskId} {
+        allow read, write: if isRoomMember(roomId);
+      }
+
+      match /activity/{eventId} {
+        allow read: if isRoomMember(roomId);
+        allow create: if isRoomMember(roomId)
+          && request.resource.data.actorUid == request.auth.uid;
+        // Activity is an append-only audit trail.
+        allow update, delete: if false;
+      }
+    }
+  }
+}

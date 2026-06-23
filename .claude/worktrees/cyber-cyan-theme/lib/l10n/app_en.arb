@@ -1,0 +1,637 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "Orbit Plan",
+  "@appTitle": {
+    "description": "The application name and wordmark."
+  },
+
+  "navHome": "Home",
+  "@navHome": {
+    "description": "Bottom navigation label for the home/tasks tab."
+  },
+  "navArchive": "Archive",
+  "@navArchive": {
+    "description": "Bottom navigation label for the archive tab."
+  },
+  "navSettings": "Settings",
+  "@navSettings": {
+    "description": "Bottom navigation label for the settings tab."
+  },
+
+  "syncLocalOnly": "Local only",
+  "@syncLocalOnly": {
+    "description": "Sync status shown when data lives only on this device."
+  },
+  "syncSynced": "Synced",
+  "@syncSynced": {
+    "description": "Sync status shown when data is synced to a room."
+  },
+  "syncSyncedRoom": "Synced · {code}",
+  "@syncSyncedRoom": {
+    "description": "Sync status with the active room code.",
+    "placeholders": {
+      "code": {
+        "type": "String",
+        "example": "AB12CD"
+      }
+    }
+  },
+
+  "statsDoneOfTotal": "{done} of {total} done",
+  "@statsDoneOfTotal": {
+    "description": "Summary of completed versus total tasks.",
+    "placeholders": {
+      "done": {
+        "type": "int",
+        "example": "3"
+      },
+      "total": {
+        "type": "int",
+        "example": "8"
+      }
+    }
+  },
+  "statsToDo": "{count} to do",
+  "@statsToDo": {
+    "description": "Count of tasks not yet started.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "statsInProgress": "{count} in progress",
+  "@statsInProgress": {
+    "description": "Count of tasks currently in progress.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+
+  "filterAll": "All",
+  "@filterAll": {
+    "description": "Filter chip showing all tasks."
+  },
+  "filterTodo": "To Do",
+  "@filterTodo": {
+    "description": "Filter chip showing tasks to do."
+  },
+  "filterInProgress": "In Progress",
+  "@filterInProgress": {
+    "description": "Filter chip showing in-progress tasks."
+  },
+  "filterDone": "Done",
+  "@filterDone": {
+    "description": "Filter chip showing completed tasks."
+  },
+
+  "categoryWork": "Work",
+  "@categoryWork": {
+    "description": "Task category: work."
+  },
+  "categoryPersonal": "Personal",
+  "@categoryPersonal": {
+    "description": "Task category: personal."
+  },
+  "categoryHealth": "Health",
+  "@categoryHealth": {
+    "description": "Task category: health."
+  },
+  "categoryLeisure": "Leisure",
+  "@categoryLeisure": {
+    "description": "Task category: leisure."
+  },
+  "categoryIdeas": "Ideas",
+  "@categoryIdeas": {
+    "description": "Task category: ideas."
+  },
+
+  "priorityLow": "Low",
+  "@priorityLow": {
+    "description": "Task priority: low."
+  },
+  "priorityMedium": "Medium",
+  "@priorityMedium": {
+    "description": "Task priority: medium."
+  },
+  "priorityHigh": "High",
+  "@priorityHigh": {
+    "description": "Task priority: high."
+  },
+
+  "statusTodo": "To do",
+  "@statusTodo": {
+    "description": "Task status: not started."
+  },
+  "statusInProgress": "In progress",
+  "@statusInProgress": {
+    "description": "Task status: in progress."
+  },
+  "statusDone": "Done",
+  "@statusDone": {
+    "description": "Task status: completed."
+  },
+
+  "emptyTitle": "No tasks yet",
+  "@emptyTitle": {
+    "description": "Empty-state title when there are no tasks."
+  },
+  "emptyBody": "Add a task to get started.",
+  "@emptyBody": {
+    "description": "Empty-state body prompting the user to add a task."
+  },
+  "emptyExampleCta": "Try: {title}",
+  "@emptyExampleCta": {
+    "description": "Suggested example task in the empty state.",
+    "placeholders": {
+      "title": {
+        "type": "String",
+        "example": "Plan the week"
+      }
+    }
+  },
+  "emptyAddExample": "Add",
+  "@emptyAddExample": {
+    "description": "Button to add the suggested example task."
+  },
+
+  "actionNewTask": "New task",
+  "@actionNewTask": {
+    "description": "Action to create a new task."
+  },
+  "actionEdit": "Edit",
+  "@actionEdit": {
+    "description": "Action to edit an item."
+  },
+  "actionDelete": "Delete",
+  "@actionDelete": {
+    "description": "Action to delete an item."
+  },
+  "actionArchive": "Archive",
+  "@actionArchive": {
+    "description": "Action to archive an item."
+  },
+  "actionCancel": "Cancel",
+  "@actionCancel": {
+    "description": "Action to cancel and dismiss."
+  },
+  "actionSave": "Save",
+  "@actionSave": {
+    "description": "Action to save changes."
+  },
+  "actionUndo": "Undo",
+  "@actionUndo": {
+    "description": "Action to undo the last change."
+  },
+  "actionSearch": "Search",
+  "@actionSearch": {
+    "description": "Action to search tasks."
+  },
+
+  "taskDeletedUndo": "Task deleted",
+  "@taskDeletedUndo": {
+    "description": "Snackbar message shown after a task is deleted."
+  },
+
+  "fieldTitle": "Title",
+  "@fieldTitle": {
+    "description": "Form field label for the task title."
+  },
+  "fieldDescription": "Description",
+  "@fieldDescription": {
+    "description": "Form field label for the task description."
+  },
+  "fieldDueDate": "Due date",
+  "@fieldDueDate": {
+    "description": "Form field label for the due date."
+  },
+  "fieldReminder": "Reminder",
+  "@fieldReminder": {
+    "description": "Form field label for the reminder."
+  },
+  "fieldTags": "Tags",
+  "@fieldTags": {
+    "description": "Form field label for tags."
+  },
+  "fieldRecurrence": "Repeat",
+  "@fieldRecurrence": {
+    "description": "Form field label for the recurrence rule."
+  },
+  "fieldSubtasks": "Subtasks",
+  "@fieldSubtasks": {
+    "description": "Form field label for subtasks."
+  },
+
+  "recurrenceNone": "Does not repeat",
+  "@recurrenceNone": {
+    "description": "Recurrence option: no repeat."
+  },
+  "recurrenceDaily": "Daily",
+  "@recurrenceDaily": {
+    "description": "Recurrence option: every day."
+  },
+  "recurrenceWeekly": "Weekly",
+  "@recurrenceWeekly": {
+    "description": "Recurrence option: every week."
+  },
+  "recurrenceMonthly": "Monthly",
+  "@recurrenceMonthly": {
+    "description": "Recurrence option: every month."
+  },
+  "recurrenceCustom": "Every {n} days",
+  "@recurrenceCustom": {
+    "description": "Recurrence option: a custom interval in days.",
+    "placeholders": {
+      "n": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+
+  "roomCreate": "Create room",
+  "@roomCreate": {
+    "description": "Action to create a sync room."
+  },
+  "roomJoin": "Join room",
+  "@roomJoin": {
+    "description": "Action to join a sync room."
+  },
+  "roomLeave": "Leave room",
+  "@roomLeave": {
+    "description": "Action to leave the current sync room."
+  },
+  "roomCodeLabel": "Room code",
+  "@roomCodeLabel": {
+    "description": "Label for the room code field."
+  },
+  "roomCodeHint": "Enter a room code",
+  "@roomCodeHint": {
+    "description": "Hint text for the room code field."
+  },
+
+  "settingsExport": "Export my data",
+  "@settingsExport": {
+    "description": "Settings action to export user data."
+  },
+  "settingsDeleteAccount": "Delete account",
+  "@settingsDeleteAccount": {
+    "description": "Settings action to delete the account."
+  },
+  "settingsAnalytics": "Share anonymous analytics",
+  "@settingsAnalytics": {
+    "description": "Settings toggle for anonymous analytics sharing."
+  },
+  "settingsTheme": "Appearance",
+  "@settingsTheme": {
+    "description": "Settings section for theme/appearance."
+  },
+  "themeSystem": "System",
+  "@themeSystem": {
+    "description": "Theme option following the system setting."
+  },
+  "themeLight": "Light",
+  "@themeLight": {
+    "description": "Theme option: light."
+  },
+  "themeDark": "Dark",
+  "@themeDark": {
+    "description": "Theme option: dark."
+  },
+
+  "onboardingNext": "Next",
+  "@onboardingNext": {
+    "description": "Onboarding action to advance to the next step."
+  },
+  "onboardingSkip": "Skip",
+  "@onboardingSkip": {
+    "description": "Onboarding action to skip the intro."
+  },
+  "onboardingDone": "Get started",
+  "@onboardingDone": {
+    "description": "Onboarding action to finish and enter the app."
+  },
+  "onboardingLinkGoogle": "Link Google account",
+  "@onboardingLinkGoogle": {
+    "description": "Onboarding action to link a Google account."
+  },
+
+  "searchHint": "Search tasks",
+  "@searchHint": {
+    "description": "Hint text for the task search field."
+  },
+  "searchClear": "Clear search",
+  "@searchClear": {
+    "description": "Semantic label for the search clear button."
+  },
+  "searchResultsTitle": "Results",
+  "@searchResultsTitle": {
+    "description": "Header above search results."
+  },
+  "searchEmpty": "No tasks match your search.",
+  "@searchEmpty": {
+    "description": "Shown when a search returns no results."
+  },
+
+  "a11yToggleComplete": "Toggle complete",
+  "@a11yToggleComplete": {
+    "description": "Semantic label for the task completion checkbox."
+  },
+  "a11yCycleStatus": "Change status",
+  "@a11yCycleStatus": {
+    "description": "Semantic label for the tappable status chip."
+  },
+  "a11yTaskActions": "Task actions",
+  "@a11yTaskActions": {
+    "description": "Semantic label for the task overflow menu."
+  },
+  "a11yExpandSubtasks": "Show subtasks",
+  "@a11yExpandSubtasks": {
+    "description": "Semantic label for the subtask disclosure toggle."
+  },
+  "a11yNewTask": "Create a new task",
+  "@a11yNewTask": {
+    "description": "Semantic label for the new task button."
+  },
+  "a11yOpenSync": "Sync and rooms",
+  "@a11yOpenSync": {
+    "description": "Semantic label for the sync/room button."
+  },
+  "a11yOpenMenu": "More",
+  "@a11yOpenMenu": {
+    "description": "Semantic label for the overflow menu button."
+  },
+
+  "subtaskProgress": "{done}/{total}",
+  "@subtaskProgress": {
+    "description": "Compact subtask completion count.",
+    "placeholders": {
+      "done": { "type": "int", "example": "1" },
+      "total": { "type": "int", "example": "3" }
+    }
+  },
+  "subtaskAddHint": "Add a subtask",
+  "@subtaskAddHint": {
+    "description": "Hint for the inline subtask add field."
+  },
+  "dueOn": "Due {date}",
+  "@dueOn": {
+    "description": "Due date label on a task card.",
+    "placeholders": {
+      "date": { "type": "String", "example": "Jun 14, 2026" }
+    }
+  },
+
+  "sheetNewTask": "New task",
+  "@sheetNewTask": {
+    "description": "Header for the create-task sheet."
+  },
+  "sheetEditTask": "Edit",
+  "@sheetEditTask": {
+    "description": "Header for the edit-task sheet."
+  },
+  "fieldCategory": "Category",
+  "@fieldCategory": {
+    "description": "Form field label for the task category."
+  },
+  "fieldPriority": "Priority",
+  "@fieldPriority": {
+    "description": "Form field label for the task priority."
+  },
+  "titleRequired": "Enter a title",
+  "@titleRequired": {
+    "description": "Validation message when the title is empty."
+  },
+  "tagAddHint": "Add tag",
+  "@tagAddHint": {
+    "description": "Hint for the tag input field."
+  },
+  "categoryAddHint": "Or type a category",
+  "@categoryAddHint": {
+    "description": "Hint for the free-text category field."
+  },
+  "recurrenceEveryNDays": "Every N days",
+  "@recurrenceEveryNDays": {
+    "description": "Recurrence option label for a custom day interval."
+  },
+  "recurrenceIntervalLabel": "Interval (days)",
+  "@recurrenceIntervalLabel": {
+    "description": "Label for the custom recurrence interval field."
+  },
+  "clear": "Clear",
+  "@clear": {
+    "description": "Generic clear action."
+  },
+  "pickDate": "Pick a date",
+  "@pickDate": {
+    "description": "Hint to choose a date."
+  },
+  "pickTime": "Pick a time",
+  "@pickTime": {
+    "description": "Hint to choose a time."
+  },
+
+  "syncTitle": "Sync",
+  "@syncTitle": {
+    "description": "Title of the sync/rooms panel."
+  },
+  "syncLocalExplainer": "Your tasks stay on this device. Create or join a room to sync them with others in real time.",
+  "@syncLocalExplainer": {
+    "description": "Explainer shown when no room is active."
+  },
+  "syncUnavailable": "Sync isn't available on this platform.",
+  "@syncUnavailable": {
+    "description": "Shown when cloud sync is unavailable."
+  },
+  "roomNameLabel": "Room name",
+  "@roomNameLabel": {
+    "description": "Label for the room name field."
+  },
+  "roomNameHint": "Name your room",
+  "@roomNameHint": {
+    "description": "Hint for the room name field."
+  },
+  "roomMembers": "Members",
+  "@roomMembers": {
+    "description": "Header for the member list."
+  },
+  "roomActivity": "Activity",
+  "@roomActivity": {
+    "description": "Header for the activity feed."
+  },
+  "roomCodeCopied": "Code copied",
+  "@roomCodeCopied": {
+    "description": "Confirmation that the room code was copied."
+  },
+  "roomCopyCode": "Copy code",
+  "@roomCopyCode": {
+    "description": "Semantic label for copying the room code."
+  },
+  "roleOwner": "Owner",
+  "@roleOwner": {
+    "description": "Member role: owner."
+  },
+  "roleMember": "Member",
+  "@roleMember": {
+    "description": "Member role: member."
+  },
+  "activityEmpty": "No activity yet.",
+  "@activityEmpty": {
+    "description": "Shown when the activity feed is empty."
+  },
+  "activityCreated": "added",
+  "@activityCreated": {
+    "description": "Activity verb: task created."
+  },
+  "activityUpdated": "edited",
+  "@activityUpdated": {
+    "description": "Activity verb: task updated."
+  },
+  "activityCompleted": "completed",
+  "@activityCompleted": {
+    "description": "Activity verb: task completed."
+  },
+  "activityDeleted": "deleted",
+  "@activityDeleted": {
+    "description": "Activity verb: task deleted."
+  },
+  "activityJoined": "joined the room",
+  "@activityJoined": {
+    "description": "Activity phrase: member joined."
+  },
+  "timeJustNow": "just now",
+  "@timeJustNow": {
+    "description": "Relative time: under a minute ago."
+  },
+  "timeMinutes": "{n}m ago",
+  "@timeMinutes": {
+    "description": "Relative time in minutes.",
+    "placeholders": { "n": { "type": "int", "example": "5" } }
+  },
+  "timeHours": "{n}h ago",
+  "@timeHours": {
+    "description": "Relative time in hours.",
+    "placeholders": { "n": { "type": "int", "example": "3" } }
+  },
+  "timeDays": "{n}d ago",
+  "@timeDays": {
+    "description": "Relative time in days.",
+    "placeholders": { "n": { "type": "int", "example": "2" } }
+  },
+
+  "onboardingTitle1": "Plan your day with focus",
+  "@onboardingTitle1": {
+    "description": "Onboarding page 1 title."
+  },
+  "onboardingBody1": "Capture tasks, set priorities and due dates, and track what's done — all offline-first.",
+  "@onboardingBody1": {
+    "description": "Onboarding page 1 body."
+  },
+  "onboardingTitle2": "Local or shared",
+  "@onboardingTitle2": {
+    "description": "Onboarding page 2 title."
+  },
+  "onboardingBody2": "Keep tasks private on this device, or create a room to sync with others in real time.",
+  "@onboardingBody2": {
+    "description": "Onboarding page 2 body."
+  },
+  "onboardingTitle3": "You're signed in",
+  "@onboardingTitle3": {
+    "description": "Onboarding page 3 title."
+  },
+  "onboardingBody3": "You're using an anonymous account. Link Google to keep your data across devices, or skip for now.",
+  "@onboardingBody3": {
+    "description": "Onboarding page 3 body."
+  },
+
+  "archiveEmpty": "No archived tasks",
+  "@archiveEmpty": {
+    "description": "Empty state for the archive screen."
+  },
+  "actionUnarchive": "Unarchive",
+  "@actionUnarchive": {
+    "description": "Action to restore an archived task."
+  },
+
+  "settingsPrivacy": "Privacy",
+  "@settingsPrivacy": {
+    "description": "Settings section for privacy."
+  },
+  "settingsData": "Data",
+  "@settingsData": {
+    "description": "Settings section for data management."
+  },
+  "settingsAccount": "Account",
+  "@settingsAccount": {
+    "description": "Settings section for account."
+  },
+  "settingsLinkGoogle": "Link Google",
+  "@settingsLinkGoogle": {
+    "description": "Settings action to link a Google account."
+  },
+  "settingsLinkApple": "Link Apple",
+  "@settingsLinkApple": {
+    "description": "Settings action to link an Apple account."
+  },
+  "accountAnonymous": "Anonymous account",
+  "@accountAnonymous": {
+    "description": "Status shown for an unlinked, anonymous account."
+  },
+  "accountSignedIn": "Signed in",
+  "@accountSignedIn": {
+    "description": "Status shown for a linked account."
+  },
+  "deleteAccountConfirmTitle": "Delete account?",
+  "@deleteAccountConfirmTitle": {
+    "description": "Title of the delete-account confirmation dialog."
+  },
+  "deleteAccountConfirmBody": "This permanently deletes your account and data. This cannot be undone.",
+  "@deleteAccountConfirmBody": {
+    "description": "Body of the delete-account confirmation dialog."
+  },
+  "exportTitle": "Exported data",
+  "@exportTitle": {
+    "description": "Title of the data export dialog."
+  },
+  "exportCopy": "Copy",
+  "@exportCopy": {
+    "description": "Action to copy exported data."
+  },
+  "exportCopied": "Copied to clipboard",
+  "@exportCopied": {
+    "description": "Confirmation that data was copied."
+  },
+  "actionClose": "Close",
+  "@actionClose": {
+    "description": "Action to close a dialog."
+  },
+  "menuArchive": "Archive",
+  "@menuArchive": {
+    "description": "Overflow menu item to open the archive."
+  },
+  "menuSettings": "Settings",
+  "@menuSettings": {
+    "description": "Overflow menu item to open settings."
+  },
+  "menuFile": "File",
+  "@menuFile": {
+    "description": "macOS menu bar: File menu."
+  },
+  "menuEdit": "Edit",
+  "@menuEdit": {
+    "description": "macOS menu bar: Edit menu."
+  },
+  "menuView": "View",
+  "@menuView": {
+    "description": "macOS menu bar: View menu."
+  },
+  "menuShowArchive": "Show Archive",
+  "@menuShowArchive": {
+    "description": "macOS menu bar: show archive item."
+  }
+}
